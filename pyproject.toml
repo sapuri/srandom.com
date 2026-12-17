@@ -12,7 +12,7 @@ dependencies = [
     "django-storages[google]>=1.14.6",
     "google-cloud-storage>=3.17.2",
     "lxml>=6.2.1",
-    "psycopg[binary]>=3.3.9",
+    "psycopg[binary]>=3.3.10",
     "requests>=2.32",
     "slack-sdk>=3.48.0",
     "social-auth-app-django==6.1.0",
