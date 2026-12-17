@@ -516,7 +516,7 @@ wheels = [
 
 [[package]]
 name = "google-cloud-storage"
-version = "3.17.2"
+version = "3.18.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "google-api-core" },
@@ -526,9 +526,9 @@ dependencies = [
     { name = "google-resumable-media" },
     { name = "requests" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/32/88/b90f3c94896ee5a8ae3eda9af98a6847c395eb15e9917fb43ffeb48a584e/google_cloud_storage-3.17.2.tar.gz", hash = "sha256:ef92d6520abd37c757a962f8702c72786ff833f8d5aa6ebeb528a0688189f64c", size = 17359031, upload-time = "2026-11-23T18:19:56.097Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/7b/62/2a4e5ab1711bfa0b135722ee9d3d7f88d99c6b72efe6acf353db95d09794/google_cloud_storage-3.18.0.tar.gz", hash = "sha256:995c8becf762b7b97e689f88d847f19c2a68dac61d38d93d10837c944add01f5", size = 17372699, upload-time = "2026-12-08T07:55:02.547Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/94/00/0fe4cb53eb14046ad9ea5462f683491a43128646b6d3656cb3f58e337a77/google_cloud_storage-3.17.2-py3-none-any.whl", hash = "sha256:5d5a1d0c9d6a4f96180a35a958bbfe81bf57ad2fab87e4ee9f78117b8d5f5f68", size = 346718, upload-time = "2026-11-23T18:19:54.215Z" },
+    { url = "https://files.pythonhosted.org/packages/50/1f/3e400362258b259a9104ae71f8d51d0494011621f18bcc46ecbcf1de7f87/google_cloud_storage-3.18.0-py3-none-any.whl", hash = "sha256:db1e3978b83976d63a1185a35ec337961cd71f0588c008cc0ae6afab574a4173", size = 349678, upload-time = "2026-12-08T07:55:00.724Z" },
 ]
 
 [[package]]
@@ -973,11 +973,11 @@ wheels = [
 
 [[package]]
 name = "slack-sdk"
-version = "3.48.0"
+version = "3.50.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/e9/5a/2f581566a103251e1b2a809dacdfbf1f42b5d6564588d0a7bd84f0896ec0/slack_sdk-3.48.0.tar.gz", hash = "sha256:e54389b4b9b221c9d57f1d98bc1e28f4918e4e0bc435cc5d430216cb1ab6ad7c", size = 277236, upload-time = "2026-11-20T05:53:59.924Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c7/f2/46c915487a4770b14083fda19406278cc953bf76d54d79f42fcf87b78f6b/slack_sdk-3.50.0.tar.gz", hash = "sha256:249ab3c206d86a78d0e26e40a292852a5088aaf9b74d6b090556366f406bc6e7", size = 287615, upload-time = "2026-12-09T03:30:56.293Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/d1/3d/66cfaec5fe2a7c7c691fa169f4d1add600b5bc2ee3524d846db9530c79cf/slack_sdk-3.48.0-py2.py3-none-any.whl", hash = "sha256:1213726e5b8015eeded608fcb3665c4e9b48af7f7f383ecc1b90af886d6aaa03", size = 336355, upload-time = "2026-11-20T05:53:58.208Z" },
+    { url = "https://files.pythonhosted.org/packages/a6/b4/e30819df2cce0cf0f8d51a405e522005e523171bf85f1c117a3b058c7df2/slack_sdk-3.50.0-py3-none-any.whl", hash = "sha256:03c3e11729f323599e488b079d0e43c2791a38f30b6b4f40ecc77a63bc1a622b", size = 346669, upload-time = "2026-12-09T03:30:54.52Z" },
 ]
 
 [[package]]
@@ -1069,15 +1069,15 @@ requires-dist = [
     { name = "django-environ", specifier = ">=0.10" },
     { name = "django-maintenance-mode", specifier = ">=0.21" },
     { name = "django-storages", extras = ["google"], specifier = ">=1.14.6" },
-    { name = "google-cloud-storage", specifier = ">=3.17.2" },
+    { name = "google-cloud-storage", specifier = ">=3.18.0" },
     { name = "lxml", specifier = ">=6.2.1" },
     { name = "psycopg", extras = ["binary"], specifier = ">=3.3.10" },
     { name = "requests", specifier = ">=2.32" },
-    { name = "slack-sdk", specifier = ">=3.48.0" },
+    { name = "slack-sdk", specifier = ">=3.50.0" },
     { name = "social-auth-app-django", specifier = "==6.1.0" },
     { name = "social-auth-core", specifier = "==5.2.0" },
     { name = "twitter", specifier = ">=1.19" },
-    { name = "uvicorn", specifier = ">=0.55.0" },
+    { name = "uvicorn", specifier = ">=0.56.0" },
     { name = "zenhan", specifier = ">=0.5" },
 ]
 
@@ -1128,15 +1128,15 @@ wheels = [
 
 [[package]]
 name = "uvicorn"
-version = "0.55.0"
+version = "0.56.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "click" },
     { name = "h11" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/60/32/ed1b49f4eca183639f1048bc48494c8e24386c865dce1357cd108d5871ea/uvicorn-0.55.0.tar.gz", hash = "sha256:b65ae5f0f30cdcbc26a104b93d7d19723aa5f46fec3915a6c247d5795449331c", size = 114540, upload-time = "2026-11-28T13:03:51.048Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/b5/ed/e5edf642fd8ce51f4695d71ce6ac8a3396bf04ddc0c58fa1e88979096117/uvicorn-0.56.0.tar.gz", hash = "sha256:060a22a20146effda0dc29a84b500504a5645f357b796f2e53c075b39c3ca440", size = 116944, upload-time = "2026-12-07T13:56:52.882Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/d2/05/3f8e143f2180eb21ed5e28b3c319143960c797c68852744c4d9116480928/uvicorn-0.55.0-py3-none-any.whl", hash = "sha256:bee604c5af6e15fb0584913c632b222c09db1048c26fc05053203207c4b9e37d", size = 87457, upload-time = "2026-11-28T13:03:49.635Z" },
+    { url = "https://files.pythonhosted.org/packages/89/03/e02c59c64b5e225d7a277e10586ac3e60ddb3c9ee839ce201313520d914a/uvicorn-0.56.0-py3-none-any.whl", hash = "sha256:978b4f27e7959078085df9213cc290aa1e3eb03de47dbee9dc3522dbd861827d", size = 88595, upload-time = "2026-12-07T13:56:51.747Z" },
 ]
 
 [[package]]
