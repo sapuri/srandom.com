@@ -10,15 +10,15 @@ dependencies = [
     "django-environ>=0.10",
     "django-maintenance-mode>=0.21",
     "django-storages[google]>=1.14.6",
-    "google-cloud-storage>=3.18.0",
+    "google-cloud-storage>=3.18.1",
     "lxml>=6.2.1",
     "psycopg[binary]>=3.3.10",
     "requests>=2.32",
-    "slack-sdk>=3.50.0",
+    "slack-sdk>=3.52.0",
     "social-auth-app-django==6.1.0",
     "social-auth-core==5.2.0",
     "twitter>=1.19",
-    "uvicorn>=0.56.0",
+    "uvicorn>=0.58.0",
     "zenhan>=0.5",
 ]
 
